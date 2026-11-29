@@ -72,6 +72,14 @@
         [-1317, 2094]
       ],
       "dimension": "minecraft:overworld"
+    },
+        {
+      "name": "Unity City Laboratory",
+      "corners": [
+        [388, -725],
+        [349, -699]
+      ],
+      "dimension": "minecraft:overworld"
     }
   ]
 }
