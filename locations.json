@@ -32,6 +32,46 @@
       "z": -1173,
       "radius": 130,
       "dimension": "minecraft:overworld"
+    },
+    {
+      "name": "Rimal Village",
+      "corners": [
+        [711, 1833],
+        [959, 2069]
+      ],
+      "dimension": "minecraft:overworld"
+    },
+    {
+      "name": "Umigawa",
+      "corners": [
+        [1087, -1853],
+        [565, -2175]
+      ],
+      "dimension": "minecraft:overworld"
+    },
+    {
+      "name": "Odyssey City",
+      "corners": [
+        [-2057, -1490],
+        [-1823, -1065]
+      ],
+      "dimension": "minecraft:overworld"
+    },
+    {
+      "name": "Gelina Village",
+      "corners": [
+        [-2069, 373],
+        [-1669, 24]
+      ],
+      "dimension": "minecraft:overworld"
+    },
+    {
+      "name": "Lone Tree",
+      "corners": [
+        [-1602, 1875],
+        [-1317, 2094]
+      ],
+      "dimension": "minecraft:overworld"
     }
   ]
 }
