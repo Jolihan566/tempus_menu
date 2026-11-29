@@ -1,5 +1,5 @@
 {
-  "fallback": "In the Wild",
+  "fallback": "Wilderness",
   "dimensions": {
     "minecraft:the_nether": "The Nether",
     "minecraft:the_end": "The End"
@@ -73,12 +73,15 @@
       ],
       "dimension": "minecraft:overworld"
     },
-        {
+    {
       "name": "Unity City Laboratory",
       "corners": [
         [388, -725],
         [349, -699]
       ],
+      "minY": 65,
+      "maxY": 80,
+      "priority": 1,
       "dimension": "minecraft:overworld"
     }
   ]
