@@ -10,6 +10,7 @@
       "x": 111,
       "z": -531,
       "radius": 325,
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -17,6 +18,7 @@
       "x": -763,
       "z": 134,
       "radius": 150,
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -24,6 +26,7 @@
       "x": -622,
       "z": -924,
       "radius": 130,
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -31,6 +34,7 @@
       "x": -329,
       "z": -1173,
       "radius": 130,
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -39,6 +43,7 @@
         [711, 1833],
         [959, 2069]
       ],
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -47,6 +52,7 @@
         [1087, -1853],
         [565, -2175]
       ],
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -55,6 +61,7 @@
         [-2057, -1490],
         [-1823, -1065]
       ],
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -63,6 +70,7 @@
         [-2069, 373],
         [-1669, 24]
       ],
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
@@ -71,6 +79,7 @@
         [-1602, 1875],
         [-1317, 2094]
       ],
+      "priority": 2,
       "dimension": "minecraft:overworld"
     },
     {
