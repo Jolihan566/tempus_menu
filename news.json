@@ -1,13 +1,59 @@
 [
-  { "text": "Tempus x GlitchxCity — her Pokémon remixes are now part of the Tempus soundtrack", "tag": "Music", "date": "2025-12-05" },
-  { "text": "Tier 7 raid dens are live — Zygarde, Koraidon, Miraidon and Terapagos are waiting", "tag": "Raids" },
-  { "text": "Shiny Sunday runs every weekend — your odds are looking real good right now", "tag": "Event" },
-  { "text": "Unity City got updates — go see what changed before someone else spoils it", "tag": "World" },
-  { "text": "New to the server? Hit up Discord and say hi, we don't bite", "tag": "Community" },
-  { "text": "Raid keys drop from Tier 5+ dens — stock up before the weekend", "tag": "Raids" },
-  { "text": "Gym leaders are active — check Discord for current challenge windows", "tag": "Gyms" },
-  { "text": "The Regalis Family is watching — tread carefully out there", "tag": "Story" },
-  { "text": "Type-locked bucket dens are open across all 18 types — find your build", "tag": "Raids" },
-  { "text": "Cobblemon spawn data is Pokédex-accurate — explore biomes and see what shows up", "tag": "World" },
-  { "text": "discord.gg/ky8zPFk — come hang, ask questions, report bugs, or just lurk", "tag": "Community" }
+  {
+    "text": "Careers are open — visit the Employment Agency and pick a company to start as a Trainee",
+    "tag": "Careers",
+    "date": "2026-12-06"
+  },
+  {
+    "text": "Nine ranks from Trainee to CEO — the first to reach the top of a company takes the only CEO seat",
+    "tag": "Careers"
+  },
+  {
+    "text": "Now hiring: Starlybucks, Umigawa Ramen, Taco Weepinbell, Kebabra, Hoothooters, Tinkaton's Tinker Shack, the Day Care, PidgeEx and Bulbabox",
+    "tag": "Careers"
+  },
+  {
+    "text": "Shifts start at your workplace — talk to the staff there, your allowance resets every in-game day",
+    "tag": "Careers"
+  },
+  {
+    "text": "Reputation is live — string S-grade shifts together for bigger tips, job-hop too much and you're Unreliable",
+    "tag": "Careers"
+  },
+  {
+    "text": "Couriers wanted — collect parcels at the depot and get them to their recipients on time, no fast travel while carrying",
+    "tag": "Careers"
+  },
+  {
+    "text": "Company news can raise or cut pay, XP and shifts for a while — check the Careers screen in the pause menu",
+    "tag": "Careers"
+  },
+  {
+    "text": "The Day Care needs hands — feed, brush and play with trainers' Pokémon while they're away",
+    "tag": "Careers"
+  },
+  {
+    "text": "Tempus x GlitchxCity — her Pokémon remixes are part of the Tempus soundtrack",
+    "tag": "Music"
+  },
+  {
+    "text": "47 fishing rods, each with its own look and animations",
+    "tag": "Fishing"
+  },
+  {
+    "text": "Tier 7 raid dens are live — Zygarde, Koraidon, Miraidon and Terapagos are waiting",
+    "tag": "Raids"
+  },
+  {
+    "text": "Shiny Sunday runs every weekend — your odds are looking real good right now",
+    "tag": "Event"
+  },
+  {
+    "text": "The Regalis Family is watching — tread carefully out there",
+    "tag": "Story"
+  },
+  {
+    "text": "discord.gg/ky8zPFk — come hang, ask questions, report bugs, or just lurk",
+    "tag": "Community"
+  }
 ]
