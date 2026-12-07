@@ -14,13 +14,19 @@
           ]
         },
         {
-          "title": "Using the Journal/Quest Log",
+          "title": "Using the Quest Log",
           "watermark": "QUESTS",
-          "body": "Your %%Journal%% tracks every quest you have started. Open it with @@/journal@@, or press %%Quest Log%% in the pause menu. Each quest shows its %%current step%%, so if you are ever unsure what to do next, check here first.",
+          "body": "Your %%Quest Log%% tracks every quest you have started. Open it with @@/quests@@, or press %%Quest Log%% in the pause menu. Each quest shows its %%current step%%, so if you are ever unsure what to do next, check here first.\n\nPress %%Track%% on a quest to pin it to your screen. A tracked quest shows a @@marker in the world@@ pointing at its next step, with the distance. When you finish it, tracking moves on to the quest that follows. Drag quests in the list to put them in your own order.\n\nThe tabs along the top hold your %%Skills%%, %%Masteries%%, %%Factions%% and %%Achievements%%.",
           "images": [
             "questlog1.png",
             "questlog2.png"
           ]
+        },
+        {
+          "title": "Controls",
+          "watermark": "KEYS",
+          "body": "These are the keys Tempus sets up for you. Change any of them under %%Options > Controls%%.\n\n      %%F%%: inspect the player you are looking at (swaps hands otherwise)\n      %%G%%: guild\n      %%F6%%: friends\n      %%F7%%: messages\n      %%F8%%: party\n      %%F9%%: fast travel\n      %%`%%: show or hide the scoreboard\n      %%Z%%: zoom\n      %%H%%: accessories\n      %%K%%: smartphone\n\nThe %%Quest Log%%, %%Field Guide%% and %%Trainer Database%% have no key by default. Open them from the @@pause menu@@, or give them a key in Controls.",
+          "images": []
         }
       ]
     },
@@ -125,7 +131,7 @@
           "title": "Skill Trees",
           "watermark": "SKILLS",
           "images": [],
-          "body": "%%Miner%% and %%Botanist%% each have a skill tree. Open them with @@/skills@@ or the %%Skills%% button in the pause menu.\n\nYou earn @@one skill point every 5 levels@@. Each tree has three paths, and at the top you choose @@one keystone@@ — pick carefully. You can respec for free once every 24 hours."
+          "body": "Each profession has a %%mastery tree%%. Open them from the %%Masteries%% tab of the Quest Log, with @@/masteries@@, or from the %%Skills%% button on your Trainer Card.\n\nYou earn @@one point every 5 levels@@. Each tree has three paths, and at the top you choose @@one keystone@@, so pick carefully. A tree can be reset from the same screen.\n\nThe %%Yakuza%% and the %%U.C.P.D%% have perks of their own, found under %%Factions%%."
         },
         {
           "title": "Capstones",
@@ -144,7 +150,7 @@
           "title": "Server Events",
           "watermark": "EVENTS",
           "images": [],
-          "body": "Staff run %%server events%% such as @@double XP@@ for a profession or for Trainer Rank. During Mining and Botanist events, node and tree cooldowns are also shorter.\n\nSee what is running with @@/events@@, the %%Events%% button in the pause menu, or the event banner on the title screen."
+          "body": "%%Server events%% such as @@double XP@@ for a profession or for Trainer Rank run through the day. During Mining and Botanist events, node and tree cooldowns are also shorter.\n\nSee what is running, and what is @@coming up today@@, with @@/events@@, the %%Events%% button in the pause menu, or the event banner on the title screen."
         },
         {
           "title": "Community Goals",
