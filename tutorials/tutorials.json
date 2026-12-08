@@ -131,7 +131,7 @@
           "title": "Skill Trees",
           "watermark": "SKILLS",
           "images": [],
-          "body": "Each profession has a %%mastery tree%%. Open them from the %%Masteries%% tab of the Quest Log, with @@/masteries@@, or from the %%Skills%% button on your Trainer Card.\n\nYou earn @@one point every 5 levels@@. Each tree has three paths, and at the top you choose @@one keystone@@, so pick carefully. A tree can be reset from the same screen.\n\nThe %%Yakuza%% and the %%U.C.P.D%% have perks of their own, found under %%Factions%%."
+          "body": "Each profession has a %%mastery tree%%. Open them from the %%Masteries%% tab of the Quest Log or with @@/masteries@@. Your %%Trainer Card%% (@@/trainer@@) shows every level at a glance.\n\nYou earn @@one point every 5 levels@@. Each tree has three paths, and at the top you choose @@one keystone@@, so pick carefully. A tree can be reset from the same screen.\n\nThe %%Yakuza%% and the %%U.C.P.D%% have perks of their own, found under %%Factions%%."
         },
         {
           "title": "Capstones",
