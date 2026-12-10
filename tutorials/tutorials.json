@@ -221,6 +221,43 @@
           "body": "Test your team against other trainers in %%Ranked PvP%%. Ranked play runs in @@seasons@@, each with its own rankings."
         }
       ]
+    },
+    {
+      "id": "property",
+      "name": "Property",
+      "icon": "compass",
+      "entries": [
+        {
+          "title": "Homes",
+          "watermark": "PROPERTY",
+          "images": [],
+          "body": "Houses around the @@Tempus Region@@ can be %%bought%% or %%rented%% with PokéDollars. A home is private: only whoever lives there, and the people they trust, can walk in or open its storage.\n\nStand inside a property and use %%/property%% to see who holds it, what it costs, and everything you can do with it.\n\n      %%Buying%%: @@one payment, and the home is yours@@\n      %%Renting%%: @@a weekly payment, first week up front@@\n\nHomes come furnished. You cannot build in them or sell them back. If an owner does not log in for %%3 months%%, the home is cleared and goes back on the market."
+        },
+        {
+          "title": "Renting",
+          "watermark": "PROPERTY",
+          "images": [],
+          "body": "Rent is taken %%every week%% while you are online. You can also pay up to %%8 weeks ahead%% from the property screen, which is the safe choice before time away.\n\nIf a payment is missed you have %%3 days%% to pay it, with a reminder each day. After that you are moved out and @@everything stored in the home is cleared@@.\n\nMoving out by choice clears the storage too, so empty your chests first. If the owner ends your rental, you keep the home until the week you have paid for runs out.\n\nYou can rent from the server or from a player who owns the home. Owners set their own weekly rent."
+        },
+        {
+          "title": "Trust and Storage",
+          "watermark": "PROPERTY",
+          "images": [],
+          "body": "Whoever lives in a home decides who else may use it, from the property screen:\n\n      %%Who may come in%%: @@nobody, friends, guild or everyone@@\n      %%Who may open storage%%: @@nobody, friends or guild@@\n      %%Trusted players%%: @@named one by one, with storage as a separate switch@@\n\nChests, barrels and other storage inside a property only open for the people allowed. While a home is rented out, its storage belongs to the renter: the owner cannot open it until the rental has ended."
+        },
+        {
+          "title": "Real Estate Agents",
+          "watermark": "PROPERTY",
+          "images": [],
+          "body": "A %%Real Estate Agent%% lists every home and business on the market in the area you are in, nearest first.\n\n      %%Attend Open House%%: @@walk round the property for 10 minutes, with a marker to find it@@\n      %%Track%%: @@a marker only, which clears when you are within 6 blocks@@\n      %%Details%%: @@the full property screen, where you can buy or rent@@\n\nProperties that are not on the market stay closed to visitors."
+        },
+        {
+          "title": "Businesses and Apartments",
+          "watermark": "PROPERTY",
+          "images": [],
+          "body": "A %%business%% is bought outright and cannot be rented out. Anyone can walk in, but its storage is the owner's. Talk to the shopkeeper to browse, and if you own it, to manage the till and stock. Shopkeepers will not serve you while you are @@wanted@@.\n\nSome businesses are %%apartment buildings%%. Each apartment inside is rented on its own, and the building's owner sets the rent and collects it. The @@Building Manager@@ shows the owner every apartment, who lives in it and when its rent is due."
+        }
+      ]
     }
   ]
 }
