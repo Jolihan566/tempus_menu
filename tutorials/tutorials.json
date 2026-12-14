@@ -219,6 +219,12 @@
           "watermark": "PVP",
           "images": [],
           "body": "Test your team against other trainers in %%Ranked PvP%%. Ranked play runs in @@seasons@@, each with its own rankings."
+        },
+        {
+          "title": "Outposts",
+          "watermark": "OUTPOSTS",
+          "images": [],
+          "body": "%%Outposts%% are camps held by trainers. Walk into one and watch where you step: a trainer who sees you from close by runs over and starts a battle. While you are in a battle, the others go back to their posts.\n\nBeat every trainer and a @@gilded chest@@ appears. Open it for Trainer XP, PokéDollars and items. Battles inside an outpost pay no experience of their own. The chest pays for the whole camp.\n\n      %%Your own camp%%: @@each player clears their own copy of an outpost@@\n      %%Parties%%: @@party members clear one together, and each opens the chest for their own reward@@\n      %%Leaving%%: @@if everyone clearing it walks out, the trainers go back to their posts and you start over@@\n      %%The chest%%: @@it waits for one hour, then it is gone@@\n\nSome outposts hold a %%trapped Pokémon%%. Clear the camp and the chest gives it to you.\n\nA cleared outpost stays quiet for a while before its trainers return."
         }
       ]
     },
