@@ -8,7 +8,7 @@
         {
           "title": "Welcome to Tempus!",
           "watermark": "START",
-          "body": "Welcome to the %%Tempus Region%%. You have arrived in @@Marino@@, a small town, in the midst of becoming a bustling hub of activity. On the beach, a @@distressed man@@ informs you that there are many stray, hungry Pokemon. Help them by adopting one, which will act as your %%Starter Pokemon%%, which is %%required to have before you are permitted to leave Marino%%.",
+          "body": "Welcome to the %%Tempus Region%%. You have arrived in @@Marino@@, a small town that is growing fast. On the beach, a @@distressed man@@ tells you the town is full of hungry stray Pokémon. Adopt one and it becomes your %%Starter Pokémon%%. You %%need a starter before you can leave Marino%%.",
           "images": [
             "marino.jpg"
           ]
@@ -38,7 +38,7 @@
         {
           "title": "PokeCenter",
           "watermark": "HEALING",
-          "body": "The %%PokeCenters%% in Tempus are Hospitals shared by Humans and Pokemon alike. %%Nurse Joy%% can be spoken with to heal your party up completely. @@Healing your Pokemon at a PokeCenter will also set your spawn point to that location.@@",
+          "body": "%%PokeCenters%% in Tempus are hospitals for people and Pokémon. Talk to %%Nurse Joy%% to heal your whole party. @@Healing at a PokeCenter also sets your spawn point there.@@",
           "images": [
             "pokecenter.jpg"
           ]
@@ -46,7 +46,7 @@
         {
           "title": "Nurse Joy Vans",
           "watermark": "HEALING",
-          "body": "%%Healing Vans%% can be found out and about across the Tempus Region. They function the same way as PokeCenters however these vans @@do not set your spawn point@@ when they are used.",
+          "body": "%%Healing Vans%% are parked around the Tempus Region. They heal your party the same way a PokeCenter does, but they @@do not set your spawn point@@.",
           "images": [
             "healingvan.jpg"
           ]
@@ -55,7 +55,7 @@
           "title": "Magiguy",
           "watermark": "UTILITY",
           "images": [],
-          "body": "%%Magiguy%% is a utility NPC found in all major locations in the @@Tempus Region@@. From here you can access any %%event rewards%% and %%Venture Quests%%."
+          "body": "%%Magiguy%% is a utility NPC who stands in every major location in the @@Tempus Region@@. Talk to him to collect %%event rewards%% and pick up %%Venture Quests%%."
         }
       ]
     },
@@ -71,7 +71,7 @@
             "gyms.jpg",
             "gyms2.jpg"
           ],
-          "body": "In Tempus, there are %%18 Gyms%% to challenge, one for each @@Pokemon Type@@. Each gym is located in a different location around the map. The more Gyms you beat, the %%higher the difficulty%% will be for subsequent Gyms. "
+          "body": "Tempus has %%18 Gyms%%, one for each @@Pokémon Type@@, and each is in a different part of the map. The more Gyms you beat, the %%harder the next ones get%%."
         },
         {
           "title": "Level Caps",
@@ -79,7 +79,7 @@
           "images": [
             "level_cap.png"
           ],
-          "body": "Beating Gyms also increases your %%Level Cap%%. In TempusMMO, there are %%19 Tiers%% total. Without beating any Gyms, players can train and use Pokemon up to the first cap in the table below. Catching Pokemon at higher levels is not restricted. Below are the Tiers for Levelling:\n\n      %%No Gyms Beaten%%: @@18@@\n      %%1 Gyms Beaten%%: @@22@@\n      %%2 Gyms Beaten%%: @@26@@\n      %%3 Gyms Beaten%%: @@32@@\n      %%4 Gyms Beaten%%: @@36@@\n      %%5 Gyms Beaten%%: @@40@@\n      %%6 Gyms Beaten%%: @@46@@\n      %%7 Gyms Beaten%%: @@50@@\n      %%8 Gyms Beaten%%: @@54@@\n      %%9 Gyms Beaten%%: @@60@@\n      %%10 Gyms Beaten%%: @@64@@\n      %%11 Gyms Beaten%%: @@68@@\n      %%12 Gyms Beaten%%: @@72@@\n      %%13 Gyms Beaten%%: @@76@@\n      %%14 Gyms Beaten%%: @@80@@\n      %%15 Gyms Beaten%%: @@86@@\n      %%16 Gyms Beaten%%: @@90@@\n      %%17 Gyms Beaten%%: @@94@@\n      %%18 Gyms Beaten%%: @@100@@"
+          "body": "Beating Gyms also raises your %%Level Cap%%. There are %%19 tiers%%. Before your first Gym you can train and use Pokémon up to level 18. You can still catch Pokémon above your cap. The caps are:\n\n      %%No Gyms Beaten%%: @@18@@\n      %%1 Gym Beaten%%: @@22@@\n      %%2 Gyms Beaten%%: @@26@@\n      %%3 Gyms Beaten%%: @@32@@\n      %%4 Gyms Beaten%%: @@36@@\n      %%5 Gyms Beaten%%: @@40@@\n      %%6 Gyms Beaten%%: @@46@@\n      %%7 Gyms Beaten%%: @@50@@\n      %%8 Gyms Beaten%%: @@54@@\n      %%9 Gyms Beaten%%: @@60@@\n      %%10 Gyms Beaten%%: @@64@@\n      %%11 Gyms Beaten%%: @@68@@\n      %%12 Gyms Beaten%%: @@72@@\n      %%13 Gyms Beaten%%: @@76@@\n      %%14 Gyms Beaten%%: @@80@@\n      %%15 Gyms Beaten%%: @@86@@\n      %%16 Gyms Beaten%%: @@90@@\n      %%17 Gyms Beaten%%: @@94@@\n      %%18 Gyms Beaten%%: @@100@@"
         }
       ]
     },
@@ -98,19 +98,19 @@
           "title": "Trainer Support Caches",
           "watermark": "REWARDS",
           "images": [],
-          "body": "%%Trainer Support Caches%% are earned from rank-ups. Each one rolls @@three rewards@@, each with its own rarity — Common, Uncommon, Rare, Epic or Legendary — plus some PokéDollars.\n\nThey hold useful trainer supplies; profession materials come from the profession caches instead."
+          "body": "%%Trainer Support Caches%% are earned from rank-ups. Each one rolls @@three rewards@@ and adds some PokéDollars. Every reward has its own rarity: Common, Uncommon, Rare, Epic or Legendary.\n\nThey hold trainer supplies. Profession materials come from the profession caches instead."
         },
         {
           "title": "Titles",
           "watermark": "TITLES",
           "images": [],
-          "body": "%%Titles%% are chat prefixes you unlock by playing. Open @@/titles@@ (or the %%Titles%% button in the pause menu) to see every title, which ones you own, and to equip one.\n\nYou earn them from Trainer Rank milestones, story chapters, profession levels, Pokédex research, bounties and events. The big rank titles include %%Victory Road Victor%% at Rank 50 and %%Hall of Famer%% at Rank 100."
+          "body": "%%Titles%% are chat prefixes you unlock by playing. Open @@/titles@@ or press %%Titles%% in the pause menu to see every title, check which ones you own and equip one.\n\nYou earn them from Trainer Rank milestones, story chapters, profession levels, Pokédex research, bounties and events. The big rank titles include %%Victory Road Victor%% at Rank 50 and %%Hall of Famer%% at Rank 100."
         },
         {
           "title": "Researcher (Pokédex)",
           "watermark": "RESEARCH",
           "images": [],
-          "body": "The %%Researcher%% profession levels up automatically as you @@catch new species@@. Its 50 levels follow your Pokédex completion — level 50 means a full Pokédex.\n\nEvery level pays a reward, with evolution items along the way, support caches every 5 levels and a %%Master Ball%% at level 50."
+          "body": "The %%Researcher%% profession levels up automatically as you @@catch new species@@. Its 50 levels follow your Pokédex completion, so level 50 means a full Pokédex.\n\nEvery level pays a reward, with evolution items along the way, support caches every 5 levels and a %%Master Ball%% at level 50."
         }
       ]
     },
@@ -125,7 +125,7 @@
           "images": [
             "tinkaton_workshop.jpg"
           ],
-          "body": "Tempus has four gathering and crafting professions: %%Miner%%, %%Botanist%%, %%Crafting%% and %%Cooking%%. Harvest nodes and Apricorn trees, craft Poké Balls and tools, and cook meals to level them up.\n\nProfession tools are @@permanent@@ — they never wear out. Upgrading a tool raises its tier."
+          "body": "Tempus has four gathering and crafting professions: %%Miner%%, %%Botanist%%, %%Crafting%% and %%Cooking%%. Harvest nodes and Apricorn trees, craft Poké Balls and tools, and cook meals to level them up.\n\nProfession tools are @@permanent@@ and never wear out. Upgrading a tool raises its tier."
         },
         {
           "title": "Skill Trees",
@@ -156,19 +156,19 @@
           "title": "Community Goals",
           "watermark": "TOGETHER",
           "images": [],
-          "body": "%%Community goals%% are server-wide targets everyone contributes to — mining nodes, harvesting trees, crafting or cooking. When the goal is reached, every contributor is paid.\n\nThe @@top contributors@@ appear on a leaderboard, and the number one spot earns a bonus Event Cache."
+          "body": "%%Community goals%% are server-wide targets that everyone works toward: mining nodes, harvesting trees, crafting or cooking. When the goal is reached, every contributor is paid.\n\nThe @@top contributors@@ appear on a leaderboard, and the number one spot earns a bonus Event Cache."
         },
         {
           "title": "Themed Events & Chronoshards",
           "watermark": "CHRONO",
           "images": [],
-          "body": "%%Themed events%% give every player personal objectives — catches, wins, hunts and more — in three tiers. Completing them pays %%Chronoshards%%.\n\nSpend Chronoshards in the @@Chronoshard Shop@@ on items, caches, titles and shiny Poké-Hats."
+          "body": "%%Themed events%% give every player personal objectives in three tiers, such as catches, wins and hunts. Completing them pays %%Chronoshards%%.\n\nSpend Chronoshards in the @@Chronoshard Shop@@ on items, caches, titles and shiny Poké-Hats."
         },
         {
           "title": "Shiny Sunday",
           "watermark": "WEEKLY",
           "images": [],
-          "body": "Every %%Sunday%% is @@Shiny Sunday@@ — the best day of the week to go shiny hunting. The event banner on the title screen and pause menu shows when it is live and how long is left."
+          "body": "Every %%Sunday%% is @@Shiny Sunday@@, the best day of the week to hunt shinies. The event banner on the title screen and pause menu shows when it is live and how long is left."
         }
       ]
     },
@@ -206,19 +206,19 @@
           "title": "Raid Dens",
           "watermark": "RAIDS",
           "images": [],
-          "body": "%%Raid dens%% come in tiers — the higher the tier, the tougher the boss and the better the rewards. @@Tier 5 and above@@ can drop raid keys, and @@Tier 7@@ dens hold legendary Pokémon. Type-locked dens exist for all 18 types.\n\nRaids are made for groups — ask in Discord to find a team."
+          "body": "%%Raid dens%% come in tiers. The higher the tier, the tougher the boss and the better the rewards. @@Tier 5 and above@@ can drop raid keys, and @@Tier 7@@ dens hold legendary Pokémon. Type-locked dens exist for all 18 types.\n\nRaids are made for groups, so ask in Discord to find a team."
         },
         {
           "title": "Regalis Camps",
           "watermark": "DANGER",
           "images": [],
-          "body": "The %%Regalis Family%% has set up camps around the region. Clearing a camp means fighting through @@waves@@ of grunts, with rewards for each wave and a bonus for clearing several.\n\nIf you flee, the camp remembers — you will have to wait before you can engage it again."
+          "body": "The %%Regalis Family%% has set up camps around the region. Clearing a camp means fighting through @@waves@@ of grunts, with rewards for each wave and a bonus for clearing several.\n\nIf you flee, you have to wait before you can take on that camp again."
         },
         {
           "title": "Ranked PvP",
           "watermark": "PVP",
           "images": [],
-          "body": "Test your team against other trainers in %%Ranked PvP%%. Ranked play runs in @@seasons@@, each with its own rankings."
+          "body": "Battle other trainers in %%Ranked PvP%%. Ranked play runs in @@seasons@@, and each season has its own rankings."
         },
         {
           "title": "Outposts",
@@ -262,6 +262,68 @@
           "watermark": "PROPERTY",
           "images": [],
           "body": "A %%business%% is bought outright and cannot be rented out. Anyone can walk in, but its storage is the owner's. Talk to the shopkeeper to browse, and if you own it, to manage the till and stock. Shopkeepers will not serve you while you are @@wanted@@.\n\nSome businesses are %%apartment buildings%%. Each apartment inside is rented on its own, and the building's owner sets the rent and collects it. The @@Building Manager@@ shows the owner every apartment, who lives in it and when its rent is due."
+        }
+      ]
+    },
+    {
+      "id": "fishing",
+      "name": "Fishing",
+      "icon": "gear",
+      "entries": [
+        {
+          "title": "Tempus Rods",
+          "watermark": "RODS",
+          "images": [],
+          "body": "%%Tempus rods%% are fishing rods with their own look, stats and tricks. Hover over one to see what it does.\n\n      %%Control%%: @@a longer catch bar@@\n      %%Power%%: @@the meter fills faster@@\n      %%Resilience%%: @@the meter drains slower when the catch slips away@@\n      %%Luck%%: @@rarer catches bite more often@@\n      %%Spare chances%%: @@a second try when a catch would get away@@\n\nSome rods also change the catch itself. A rod can %%stab%% or %%slash%% for bursts of progress, %%freeze%% the catch in place, pull the bar toward it like a %%magnet%%, or hold every quarter of the meter once you reach it.\n\nThe special rods carry an %%aura%% of particles while you hold them.\n\nRods cannot be thrown away. Keep them in your inventory or on the %%Rods%% page of your bag, which holds rods and bait only."
+        },
+        {
+          "title": "The Fishing Game",
+          "watermark": "FISHING",
+          "images": [],
+          "body": "When something bites, reel in to start the catch. Hold the mouse or Space to raise the bar and let go to lower it. Keep the bar on the catch until the meter is full.\n\nA catch where the bar never loses the fish is a %%perfect catch%%. Some quests and rewards ask for those.\n\nA few rods play differently:\n\n      %%Rhythm%%: @@click as each note crosses the line@@\n      %%Tug of war%%: @@click fast, and stop while the catch thrashes@@\n      %%Strike%%: @@click when the sweeping needle is on the catch@@\n\nThe colour of the bite flash tells you how rare the catch is before you reel."
+        },
+        {
+          "title": "Fishing Zones",
+          "watermark": "ZONES",
+          "images": [],
+          "body": "Some waters are %%fishing zones%%. They have their own catches and their own rarities, which can be different from anywhere else in the region.\n\nA zone can hold Pokémon, items and even rods that only bite there. Some catches only bite on one particular rod, so it is worth trying a new rod in old water.\n\nBait works in a fishing zone the same way it does everywhere else, and a catch uses it up."
+        },
+        {
+          "title": "Angler Rank",
+          "watermark": "ANGLER",
+          "images": [],
+          "body": "Every catch earns %%Angler%% experience, and a perfect catch earns double. Talk to %%Ness%% on Marino beach once you have a Pokémon to begin.\n\nAngler levels pay PokéDollars, and new rods at levels 6, 10, 14, 18, 24 and 30.\n\nEvery 2 levels also gives a skill point for the %%Path of the Angler%%:\n\n      %%Steady Hands%%: @@easier catches@@\n      %%Tackle Box%%: @@bait that lasts, and second catches on one line@@\n      %%Lucky Waters%%: @@more Pokémon, rarer catches and shinies@@\n\nEach path ends in a keystone, and you can hold one at a time:\n\n      %%Angler's Instinct%%: @@press B during a catch to land it at once, every 10 minutes@@\n      %%Netcaster%%: @@every perfect catch brings up a second one@@\n      %%Treasure Sense%%: @@a chance of treasure with any catch@@"
+        },
+        {
+          "title": "Earning Rods",
+          "watermark": "RODS",
+          "images": [],
+          "body": "There are many rods, and each kind is earned a different way.\n\n      %%The Long Cast%%: @@Ness's quests give your first four rods@@\n      %%Angler rank%%: @@six rods as you level@@\n      %%Badge Tackle%%: @@a type rod for every gym leader you beat. Tell Ness or Brannock after each badge@@\n      %%Brannock's Ledger%%: @@eleven feats, each worth a rod@@\n      %%Hidden rods%%: @@eight rods stand somewhere in the region. Try to take one and it will tell you what it wants@@\n\nAny rod can be %%mastered%%. Ask Ness while holding it, land the catches it asks for, and you earn a stronger version of the same rod.\n\nDuring %%Tidal Surge%%, the Derby pays Chronoshards for catches landed while the event runs."
+        }
+      ]
+    },
+    {
+      "id": "factions",
+      "name": "Factions",
+      "icon": "fist",
+      "entries": [
+        {
+          "title": "Territory Control",
+          "watermark": "TURF",
+          "images": [],
+          "body": "The %%U.C.P.D%% and the %%Yakuza%% fight over seven towns: Rimal Village, Umigawa, Odyssey City, Gelina Village, Lone Tree, Marino Village and Unity City. Each town has a meter that runs from the U.C.P.D at one end to the Yakuza at the other. Open the map with @@/territory@@.\n\n      %%Robberies%%: @@push the town toward the Yakuza@@\n      %%Arrests and surrenders%%: @@push it toward the U.C.P.D@@\n      %%Faction tasks%%: @@2 points for your side in the task's town@@\n\nA faction takes a town when its side of the meter reaches %%40%%, and loses it when the meter falls under %%20%%. @@Unity City@@ is harder: 75 to take and 45 to keep. Every meter drifts 5 points back toward the middle each hour, so a town has to be worked to stay held.\n\nHolding a town helps your side there. Under the Yakuza, robberies pay 10% more and heat fades faster. Under the U.C.P.D, warrants clear in 5 minutes, bounties are bigger and shops are safer. Members also earn 5 Chronoshards an hour while they are in a town their side holds."
+        },
+        {
+          "title": "Turf Wars and Faction Events",
+          "watermark": "EVENTS",
+          "images": [],
+          "body": "A few events start by themselves as towns change hands. Each one is announced to everyone online.\n\n      %%Turf war%%: @@a town taken 3 times in one day. For the next hour, every change to its meter counts double@@\n      %%U.C.P.D Crackdown%%: @@starts when the Yakuza reach 4 towns. Arrests pay double reputation for 3 hours@@\n      %%Crime Wave%%: @@starts when the U.C.P.D reach 4 towns. Robberies pay double reputation for 3 hours@@\n      %%Yakuza Empire / Iron Law%%: @@a side that holds all 7 towns pays each of its members 100 Chronoshards a week@@\n\nA Crackdown or a Crime Wave can start once a day at most."
+        },
+        {
+          "title": "Faction Tasks",
+          "watermark": "TASKS",
+          "images": [],
+          "body": "Members of the %%U.C.P.D%% and the %%Yakuza%% can take small jobs from their faction's board. Officers use the @@Duty Board@@ at the U.C.P.D station desk. The Yakuza have a @@Job Board@@ of their own.\n\nEach board offers %%6 jobs a day%%, and each job names the town it has to be done in:\n\n      %%Beat Patrol / Walk the Turf%%: @@cover 400 blocks inside the town@@\n      %%Shop Check / Collection Round%%: @@talk to 2 store keepers in the town@@\n      %%Stray Roundup / New Muscle%%: @@catch 3 wild Pokémon in the town@@\n      %%Keep the Peace / Show of Force%%: @@win 3 battles against wild Pokémon or trainers in the town@@\n\nA finished job pays %%4 reputation%% with your faction, %%2 territory points%% in that town, 100 PokéDollars and some Trainer XP. The boards change every day.\n\nYou have to be a member to use a board: Cadet or higher in the U.C.P.D, Shatei or higher in the Yakuza. A store you own does not count toward a job, and the same store keeper will not count twice in a row."
         }
       ]
     }
