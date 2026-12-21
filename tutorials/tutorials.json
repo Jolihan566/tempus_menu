@@ -26,7 +26,9 @@
           "title": "Controls",
           "watermark": "KEYS",
           "body": "These are the keys Tempus sets up for you. Change any of them under %%Options > Controls%%.\n\n      %%F%%: inspect the player you are looking at (swaps hands otherwise)\n      %%G%%: guild\n      %%F6%%: friends\n      %%F7%%: messages\n      %%F8%%: party\n      %%F9%%: fast travel\n      %%`%%: show or hide the scoreboard\n      %%Z%%: zoom\n      %%H%%: accessories\n      %%K%%: smartphone\n\nThe %%Quest Log%%, %%Field Guide%% and %%Trainer Database%% have no key by default. Open them from the @@pause menu@@, or give them a key in Controls.",
-          "images": []
+          "images": [
+            "controls.png"
+          ]
         }
       ]
     },
@@ -54,7 +56,9 @@
         {
           "title": "Magiguy",
           "watermark": "UTILITY",
-          "images": [],
+          "images": [
+            "magiguy.jpg"
+          ],
           "body": "%%Magiguy%% is a utility NPC who stands in every major location in the @@Tempus Region@@. Talk to him to collect %%event rewards%% and pick up %%Venture Quests%%."
         }
       ]
@@ -91,53 +95,72 @@
         {
           "title": "Trainer Rank",
           "watermark": "RANK",
-          "images": [],
+          "images": [
+            "trainer_rank.png"
+          ],
           "body": "Your %%Trainer Rank%% is account-wide progress that goes all the way to @@Rank 100@@. Almost everything you do earns Trainer XP: story quests, NPC and gym battles, catching Pokémon, side quests and bounties.\n\nEvery rank-up pays a %%Trainer Support Cache%%, and every @@5 ranks@@ you also get PokéDollars and extra caches. Check your rank any time with @@/trainer@@ or the %%Trainer%% button in the pause menu."
         },
         {
           "title": "Trainer Support Caches",
           "watermark": "REWARDS",
-          "images": [],
+          "images": [
+            "support_cache.png"
+          ],
           "body": "%%Trainer Support Caches%% are earned from rank-ups. Each one rolls @@three rewards@@ and adds some PokéDollars. Every reward has its own rarity: Common, Uncommon, Rare, Epic or Legendary.\n\nThey hold trainer supplies. Profession materials come from the profession caches instead."
         },
         {
           "title": "Titles",
           "watermark": "TITLES",
-          "images": [],
+          "images": [
+            "titles.png"
+          ],
           "body": "%%Titles%% are chat prefixes you unlock by playing. Open @@/titles@@ or press %%Titles%% in the pause menu to see every title, check which ones you own and equip one.\n\nYou earn them from Trainer Rank milestones, story chapters, profession levels, Pokédex research, bounties and events. The big rank titles include %%Victory Road Victor%% at Rank 50 and %%Hall of Famer%% at Rank 100."
         },
         {
           "title": "Researcher (Pokédex)",
           "watermark": "RESEARCH",
-          "images": [],
+          "images": [
+            "researcher.png"
+          ],
           "body": "The %%Researcher%% profession levels up automatically as you @@catch new species@@. Its 50 levels follow your Pokédex completion, so level 50 means a full Pokédex.\n\nEvery level pays a reward, with evolution items along the way, support caches every 5 levels and a %%Master Ball%% at level 50."
         }
       ]
     },
     {
       "id": "professions",
-      "name": "Professions",
+      "name": "Careers and Skills",
       "icon": "gear",
       "entries": [
         {
-          "title": "Professions",
+          "title": "Careers",
           "watermark": "JOBS",
           "images": [
-            "tinkaton_workshop.jpg"
+            "careers1.jpg",
+            "careers2.png"
           ],
-          "body": "Tempus has four gathering and crafting professions: %%Miner%%, %%Botanist%%, %%Crafting%% and %%Cooking%%. Harvest nodes and Apricorn trees, craft Poké Balls and tools, and cook meals to level them up.\n\nProfession tools are @@permanent@@ and never wear out. Upgrading a tool raises its tier."
+          "body": "Take a job at the %%Employment Agency%%. Nine companies are hiring, from coffee shops and kitchens to couriers and the Day Care. You work for @@one company at a time@@, and your progress with each company is kept if you switch.\n\nTalk to the job NPC at your company to start a %%shift%%. A shift is a short run of orders, graded from S down to D. Better grades mean better pay and tips.\n\n      %%Shifts%%: @@3 to 5 a day, counted by the in-game day@@\n      %%Ranks%%: @@nine, from Trainee up to CEO. Job XP from shifts moves you up@@\n      %%Reputation%%: @@rises with good grades and raises your tips. Changing jobs too often lowers it@@\n      %%Upgrades%%: @@Equipment, Training, Customer Service and Stamina, bought with PokéDollars as you rank up@@\n      %%Company events%%: @@a festival or an inspection can change pay and shifts for a while. The agency shows what is running@@\n\nEach company has %%one CEO%%. The first player to reach the top takes the seat, and loses it after 14 days without working a shift.\n\nYour %%Trainer Card%% (@@/trainer@@) shows your rank and earnings with every company."
         },
         {
-          "title": "Skill Trees",
+          "title": "Skills",
           "watermark": "SKILLS",
-          "images": [],
-          "body": "Each profession has a %%mastery tree%%. Open them from the %%Masteries%% tab of the Quest Log or with @@/masteries@@. Your %%Trainer Card%% (@@/trainer@@) shows every level at a glance.\n\nYou earn @@one point every 5 levels@@. Each tree has three paths, and at the top you choose @@one keystone@@, so pick carefully. A tree can be reset from the same screen.\n\nThe %%Yakuza%% and the %%U.C.P.D%% have perks of their own, found under %%Factions%%."
+          "images": [
+            "skills.png"
+          ],
+          "body": "%%Skills%% level up as you do the work they are named for. See them in the %%Skills%% tab of the Quest Log or with @@/skills@@. Your %%Trainer Card%% (@@/trainer@@) shows every level too.\n\n      %%Angler%%: @@land catches with any rod. Perfect catches count double@@\n      %%Botanist%%: @@harvest berry bushes and Apricorn trees@@\n      %%Miner%%: @@dig ore nodes@@\n      %%Crafting%%: @@make Poké Balls and tools@@\n      %%Cooking%%: @@prepare meals at a Cooking Station@@\n      %%Researcher%%: @@register new species in your Pokédex@@\n\nProfession tools are @@permanent@@ and never wear out. Upgrading a tool raises its tier."
+        },
+        {
+          "title": "Masteries",
+          "watermark": "MASTERY",
+          "images": [
+            "masteries.png"
+          ],
+          "body": "Angler, Botanist, Miner, Crafting and Cooking each have a %%mastery tree%%. Open them from the %%Masteries%% tab of the Quest Log or with @@/masteries@@. Pick a tree along the top, click a node to read what it does, and press %%Learn%% to spend a point on it.\n\nMost skills give @@one point every 5 levels@@. Angler gives one every 2. Each tree has three paths, and at the end you choose @@one keystone@@, so pick carefully. %%Reset%% on the same screen hands your points back and costs a reset token.\n\nThe %%Yakuza%% and the %%U.C.P.D%% have perks of their own, found under %%Factions%%."
         },
         {
           "title": "Capstones",
           "watermark": "MASTERY",
           "images": [],
-          "body": "Keep levelling past the skill tree for %%capstone%% bonuses at @@levels 60, 80 and 100@@, including bonus XP and, at 100, a small chance of a %%Pristine Reward Cache%%."
+          "body": "Keep levelling past the mastery tree for %%capstone%% bonuses at @@levels 60, 80 and 100@@, including bonus XP and, at 100, a small chance of a %%Pristine Reward Cache%%."
         }
       ]
     },
