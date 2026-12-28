@@ -284,7 +284,7 @@
           "title": "Businesses and Apartments",
           "watermark": "PROPERTY",
           "images": [],
-          "body": "A %%business%% is bought outright and cannot be rented out. Anyone can walk in, but its storage is the owner's. Talk to the shopkeeper to browse, and if you own it, to manage the till and stock. Shopkeepers will not serve you while you are @@wanted@@.\n\nSome businesses are %%apartment buildings%%. Each apartment inside is rented on its own, and the building's owner sets the rent and collects it. The @@Building Manager@@ shows the owner every apartment, who lives in it and when its rent is due."
+          "body": "A %%business%% is bought outright and cannot be rented out. Anyone can walk in, but its storage is the owner's. Talk to the shopkeeper to browse, and if you own it, to manage the till and stock. Shopkeepers will not serve you while you are @@wanted@@.\n\nSome businesses are %%apartment buildings%%. Each apartment inside can be %%rented%% by the week or %%bought%% outright:\n\n      %%Renting%%: @@1,000 PokéDollars a week unless the building's owner has set another rent@@\n      %%Buying%%: @@500,000 PokéDollars, once. A bought apartment pays no rent, and the building's owner cannot move you out@@\n      %%The whole building%%: @@costs the price of every apartment in it. Its owner collects the rent and sets what the next renter pays@@\n\nThe @@Building Manager@@ shows the owner every apartment, who lives in it and when its rent is due."
         }
       ]
     },
