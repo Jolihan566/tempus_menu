@@ -331,6 +331,12 @@
       "icon": "fist",
       "entries": [
         {
+          "title": "Joining a Faction",
+          "watermark": "JOIN",
+          "images": [],
+          "body": "Tempus has two rival factions, the %%U.C.P.D%% and the %%Yakuza%%. You can only belong to one.\n\n      %%U.C.P.D%%: @@talk to the Desk Sergeant at the U.C.P.D station in Unity City and ask to join. You become a Cadet on the spot and get a pair of handcuffs@@\n      %%Yakuza%%: @@there is no sign-up. Rob stores to earn standing with the family. At 50 you become a Shatei, and the Yakuza Contact starts giving you work@@\n\nThe desk turns away wanted players and anyone who already runs with the Yakuza. Ask the Yakuza Contact how to get in and he will tell you how far along you are.\n\nYour standing with both is under %%Factions%% in the Quest Log. Members get their faction's job board, its perks and a share of what its towns earn."
+        },
+        {
           "title": "Territory Control",
           "watermark": "TURF",
           "images": [],
