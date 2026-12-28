@@ -284,7 +284,19 @@
           "title": "Businesses and Apartments",
           "watermark": "PROPERTY",
           "images": [],
-          "body": "A %%business%% is bought outright and cannot be rented out. Anyone can walk in, but its storage is the owner's. Talk to the shopkeeper to browse, and if you own it, to manage the till and stock. Shopkeepers will not serve you while you are @@wanted@@.\n\nSome businesses are %%apartment buildings%%. Each apartment inside can be %%rented%% by the week or %%bought%% outright:\n\n      %%Renting%%: @@1,000 PokéDollars a week unless the building's owner has set another rent@@\n      %%Buying%%: @@500,000 PokéDollars, once. A bought apartment pays no rent, and the building's owner cannot move you out@@\n      %%The whole building%%: @@costs the price of every apartment in it. Its owner collects the rent and sets what the next renter pays@@\n\nThe @@Building Manager@@ shows the owner every apartment, who lives in it and when its rent is due."
+          "body": "A %%business%% is bought outright and cannot be rented out. Anyone can walk in, but its storage is the owner's. Talk to the shopkeeper to browse, and if you own it, to manage the till and stock. Shopkeepers will not serve you while you are @@wanted@@.\n\nSome businesses are %%apartment buildings%%. Each apartment inside can be %%rented%% by the week or %%bought%% outright:\n\n      %%Renting%%: @@5,000 PokéDollars a week unless the building's owner has set another rent@@\n      %%Buying%%: @@500,000 PokéDollars, once. A bought apartment pays no rent, and the building's owner cannot move you out@@\n      %%The whole building%%: @@costs the price of every apartment in it. Its owner collects the rent and sets what the next renter pays@@\n\nThe @@Building Manager@@ shows the owner every apartment, who lives in it and when its rent is due."
+        },
+        {
+          "title": "Property Tax",
+          "watermark": "PROPERTY",
+          "images": [],
+          "body": "Every property you %%own%% pays a weekly tax. Renters pay rent and no tax.\n\n      %%Rate%%: @@0.25% of the property's value each week. A 500,000 apartment costs 1,250 a week@@\n      %%More properties%%: @@each extra property you own adds 0.05% to the rate on all of them, up to 0.5%@@\n      %%First week%%: @@free after you buy@@\n      %%Paying%%: @@the tax comes out of your balance while you are online. You can also pay a week ahead from the property screen@@\n\nIf the tax goes unpaid for 3 days the property is %%frozen%%. A frozen property collects no rent, and you cannot change its rent or hand it to someone else. Pay what is owed and it works again straight away.\n\nA property is never taken from you over tax. The @@90 day inactivity rule@@ still applies."
+        },
+        {
+          "title": "Your Properties",
+          "watermark": "PROPERTY",
+          "images": [],
+          "body": "%%Properties%% in the pause menu lists everything you own or rent, with the rent or tax due on each.\n\n      %%Manage%%: @@opens the property screen from anywhere@@\n      %%Teleport%%: @@takes you to the property@@\n\nYou get %%5 free teleports%% every 24 hours, shared across all your properties. After that each teleport costs @@5,000 PokéDollars@@ until the free ones come back, and the button asks you to click twice before it charges you.\n\nYou cannot teleport during a battle or while you are @@wanted@@."
         }
       ]
     },
