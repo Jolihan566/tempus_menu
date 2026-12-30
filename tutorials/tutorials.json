@@ -278,7 +278,7 @@
           "title": "Real Estate Agents",
           "watermark": "PROPERTY",
           "images": [],
-          "body": "A %%Real Estate Agent%% lists every home and business on the market in the area you are in, nearest first.\n\n      %%Attend Open House%%: @@walk round the property for 10 minutes, with a marker to find it@@\n      %%Track%%: @@a marker only, which clears when you are within 6 blocks@@\n      %%Details%%: @@the full property screen, where you can buy or rent@@\n\nProperties that are not on the market stay closed to visitors."
+          "body": "A %%Real Estate Agent%% lists every home and business on the market in the area you are in, nearest first, with the street each one is on.\n\n      %%Open House%%: @@walk round the property for 10 minutes, with a marker to find it@@\n      %%Track%%: @@a marker only, which clears when you are within 6 blocks@@\n      %%Details%%: @@the full property screen, where you can buy or rent@@\n\nProperties that are not on the market stay closed to visitors."
         },
         {
           "title": "Businesses and Apartments",
